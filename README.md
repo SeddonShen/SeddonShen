@@ -11,15 +11,15 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 31 October 2026 - To: 30 November 2026
+From: 02 November 2026 - To: 02 December 2026
 
-Total Time: 10 hrs 15 mins
+Total Time: 4 hrs 37 mins
 
-Other         3 hrs 8 mins          ███████▓░░░░░░░░░░░░░░░░░   30.63 %
-Markdown      2 hrs 3 mins          █████░░░░░░░░░░░░░░░░░░░░   20.07 %
-Python        1 hr 24 mins          ███▒░░░░░░░░░░░░░░░░░░░░░   13.71 %
-Rust          54 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   08.90 %
-C++           40 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.52 %
+Other         1 hr 27 mins          ████████░░░░░░░░░░░░░░░░░   31.47 %
+Markdown      1 hr 8 mins           ██████▒░░░░░░░░░░░░░░░░░░   24.68 %
+Python        42 mins               ████░░░░░░░░░░░░░░░░░░░░░   15.34 %
+YAML          35 mins               ███▒░░░░░░░░░░░░░░░░░░░░░   12.86 %
+Image (png)   26 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.39 %
 ```
 
 <!--END_SECTION:waka-->
