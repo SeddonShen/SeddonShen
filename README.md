@@ -11,11 +11,15 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 25 November 2026 - To: 25 December 2026
+From: 27 November 2026 - To: 27 December 2026
 
-Total Time: 0 secs
+Total Time: 6 hrs 53 mins
 
-No activity tracked
+Markdown      3 hrs 39 mins         █████████████▒░░░░░░░░░░░   53.07 %
+JavaScript    55 mins               ███▒░░░░░░░░░░░░░░░░░░░░░   13.39 %
+TypeScript    39 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.63 %
+Python        24 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.85 %
+YAML          16 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.95 %
 ```
 
 <!--END_SECTION:waka-->
